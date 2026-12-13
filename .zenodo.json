@@ -1,0 +1,13 @@
+{
+  "title": "Open materials and method for AI-produced results in exact statistical physics",
+  "upload_type": "software",
+  "creators": [{"name": "Dospayev, Abylay", "affiliation": "Arizona State University"}],
+  "description": "<p>Code, data, AI referee reports, prompts and a method write-up behind preprints on exact current statistics of exclusion processes (open SSEP on a segment; the Jacobian of the open ASEP T-Q system equals the staircase tableaux partition function; Hirzebruch genera and exclusion processes).</p><p><strong>Role of the author and use of AI.</strong> The author is a computer science student, not a mathematician. The mathematics was produced by AI systems, mainly Anthropic's Claude with contributions from Google Gemini, in a workflow the author set up and directed: separate AI sessions proposed results, wrote proofs and refereed each other, and independent code re-checked the claims. The author organised and checked this process but cannot personally vouch for every step. No external peer review so far; expert reading is invited. METHOD.md describes the pipeline and the AI's mistakes and how they were caught.</p>",
+  "license": "cc-by-4.0",
+  "keywords": ["AI for mathematics", "exclusion process", "Bethe ansatz", "staircase tableaux", "reproducibility"],
+  "related_identifiers": [
+    {"identifier": "10.5281/zenodo.25148425", "relation": "isSupplementTo", "scheme": "doi"},
+    {"identifier": "10.5281/zenodo.25148528", "relation": "isSupplementTo", "scheme": "doi"},
+    {"identifier": "10.5281/zenodo.25148461", "relation": "isSupplementTo", "scheme": "doi"}
+  ]
+}
