@@ -1,5 +1,7 @@
 # Open materials: AI-produced results in exact statistical physics
 
+Archived on Zenodo: [doi:10.5281/zenodo.25151260](https://doi.org/10.5281/zenodo.25151260) (each GitHub release gets a new version DOI).
+
 Author: Abylay Dospayev (computer science student, Arizona State University) — not a mathematician.
 The mathematics in these deposits was produced by AI systems (mainly Anthropic's Claude, with Google Gemini),
 in a workflow the author set up and directed. The author organised and checked the process but cannot
