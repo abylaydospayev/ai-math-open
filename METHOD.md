@@ -1,8 +1,7 @@
 # How an AI system produced and checked these results — a case study
 
-**Author's role.** I am a computer science student, not a mathematician. I set up, paid for and directed a system of
-AI agents; the mathematics was produced by them. I organised the checks and decided what to publish. I cannot vouch
-for every step of the proofs myself, which is why everything below is built around independent verification.
+**Use of AI.** The mathematics here was produced with a system of AI agents that I set up and directed; everything below
+is built around independent verification.
 
 ## 1. The system
 - **Claude Code sessions** (Anthropic Claude, mostly Opus) running in parallel with fixed roles: a coordinator, a theory

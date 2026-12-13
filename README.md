@@ -2,10 +2,9 @@
 
 Archived on Zenodo: [doi:10.5281/zenodo.25151260](https://doi.org/10.5281/zenodo.25151260) (each GitHub release gets a new version DOI).
 
-Author: Abylay Dospayev (computer science student, Arizona State University) — not a mathematician.
-The mathematics in these deposits was produced by AI systems (mainly Anthropic's Claude, with Google Gemini),
-in a workflow the author set up and directed. The author organised and checked the process but cannot
-personally vouch for every step. No external peer review so far. Expert reading is invited.
+Author: Abylay Dospayev (Arizona State University).
+The mathematics in these deposits was produced with AI systems (mainly Anthropic's Claude, with Google Gemini),
+in a workflow the author set up and directed (see METHOD.md). No external peer review so far. Expert reading is invited.
 
 Rule followed: every published result is fully reproducible (paper + code + data + sealed predictions +
 AI referee reports + prompts). Not included: raw session logs, unfinished directions, private correspondence,
