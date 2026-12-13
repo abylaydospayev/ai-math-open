@@ -1,0 +1,9 @@
+n=3 Hecke relations hold: True; sum(R_i - 1) == rainbow forward generator: True
+n=3  P(pi_t=w) = P(pi_t=w^-1) for all w, t^j j<=5: True
+n=3  corrupted (colour 0 swaps at double rate): inversion symmetry holds? False (expected False)
+n=4 Hecke relations hold: True; sum(R_i - 1) == rainbow forward generator: True
+n=4  P(pi_t=w) = P(pi_t=w^-1) for all w, t^j j<=5: True
+n=4  corrupted (colour 0 swaps at double rate): inversion symmetry holds? False (expected False)
+layout segment sites -1..2, L=1: (Q1,-Q2) =_d (N0, N0-N_L) to t^5: True ; corrupted target matches? False (expected False)
+layout segment sites -1..2, L=2: (Q1,-Q2) =_d (N0, N0-N_L) to t^5: True ; corrupted target matches? False (expected False)
+layout segment sites -2..3, L=1: (Q1,-Q2) =_d (N0, N0-N_L) to t^5: True ; corrupted target matches? False (expected False)

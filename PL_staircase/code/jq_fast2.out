@@ -1,0 +1,40 @@
+L=1 r=sym: det M (dL dR)^L = -(r - 1)**2*(r + 1)**2*(alpha + beta + delta + gamma)/r
+  constant factor r - 1 ^ 2
+  constant factor r + 1 ^ 2
+  rate factor: total degree 1, 4 terms, coefficient signs {1}, mult 1
+  (1s)
+L=2 r=sym: det M (dL dR)^L = (r - 1)**4*(r + 1)**4*(r**2 + 1)*(alpha**2*beta + alpha**2*delta + alpha**2 + alpha*beta**2 + 2*alpha*beta*delta + 2*alpha*beta*gamma + alpha*beta*r**2 + alpha*beta + alpha*delta**2 + 2*alpha*delta*gamma + alpha*delta*r**2 + alpha*delta + alpha*gamma*r**2 + alpha*gamma +
+  constant factor r - 1 ^ 4
+  constant factor r + 1 ^ 4
+  constant factor r**2 + 1 ^ 1
+  rate factor: total degree 4, 28 terms, coefficient signs {1}, mult 1
+  (7s)
+L=3 r=sym: det M (dL dR)^L = -(r - 1)**6*(r + 1)**6*(r**2 + 1)*(r**2 - r + 1)*(r**2 + r + 1)*(2*alpha**3*beta**2 + alpha**3*beta*delta*r**2 + 3*alpha**3*beta*delta + alpha**3*beta*r**2 + 2*alpha**3*beta + alpha**3*delta**2*r**2 + alpha**3*delta**2 + alpha**3*delta*r**2 + 2*alpha**3*delta + alpha**3 
+  constant factor r - 1 ^ 6
+  constant factor r + 1 ^ 6
+  constant factor r**2 - r + 1 ^ 1
+  constant factor r**2 + 1 ^ 1
+  constant factor r**2 + r + 1 ^ 1
+  rate factor: total degree 9, 165 terms, coefficient signs {1}, mult 1
+  (35s)
+L=5 r=1/2: det M (dL dR)^L = -179711202825*(16908288*alpha**5*beta**4 + 40685568*alpha**5*beta**3*delta + 21217280*alpha**5*beta**3 + 36034560*alpha**5*beta**2*delta**2 + 45609984*alpha**5*beta**2*delta + 13291520*alpha**5*beta**2 + 14542080*alpha**5*beta*delta**3 + 31966464*alpha**5*beta*delta**2 +
+  rate factor: total degree 9, 335 terms, coefficient signs {1}, mult 1
+  (12s)
+L=5 r=1/10: det M (dL dR)^L = -9413850504920694088808940692050485139401*(1408020000000000000000*alpha**5*beta**4 + 2837230701000000000000*alpha**5*beta**3*delta + 1422110300000000000000*alpha**5*beta**3 + 2045432509020000000000*alpha**5*beta**2*delta**2 + 2850422207010000000000*alpha**5*beta**2*delt
+  rate factor: total degree 9, 335 terms, coefficient signs {1}, mult 1
+  (10s)
+L=5 r=9/10: det M (dL dR)^L = -28121096648058214448819174687685001*(2179220000000000000000*alpha**5*beta**4 + 7721085421000000000000*alpha**5*beta**3*delta + 4063142300000000000000*alpha**5*beta**3 + 10251988677020000000000*alpha**5*beta**2*delta**2 + 11110985091010000000000*alpha**5*beta**2*delta +
+  rate factor: total degree 9, 335 terms, coefficient signs {1}, mult 1
+  (11s)
+L=6 r=1/2: det M (dL dR)^L = 2207752126705125*(58976108544*alpha**6*beta**5 + 157177872384*alpha**6*beta**4*delta + 76225183744*alpha**6*beta**4 + 166176768000*alpha**6*beta**3*delta**2 + 191905595392*alpha**6*beta**3*delta + 50733514752*alpha**6*beta**3 + 90859560960*alpha**6*beta**2*delta**3 + 179
+  rate factor: total degree 11, 609 terms, coefficient signs {1}, mult 1
+  (30s)
+L=4 r=sym: det M (dL dR)^L = (r - 1)**8*(r + 1)**8*(r**2 + 1)**2*(r**4 + 1)*(r**2 - r + 1)*(r**2 + r + 1)*(alpha**4*beta**3*r**2 + 5*alpha**4*beta**3 + 2*alpha**4*beta**2*delta*r**4 + 7*alpha**4*beta**2*delta*r**2 + 9*alpha**4*beta**2*delta + alpha**4*beta**2*r**4 + 5*alpha**4*beta**2*r**2 + 5*alpha
+  constant factor r - 1 ^ 8
+  constant factor r + 1 ^ 8
+  constant factor r**2 - r + 1 ^ 1
+  constant factor r**2 + r + 1 ^ 1
+  constant factor r**2 + 1 ^ 2
+  constant factor r**4 + 1 ^ 1
+  rate factor: total degree 16, 719 terms, coefficient signs {1}, mult 1
+  (139s)

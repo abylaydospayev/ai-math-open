@@ -1,0 +1,75 @@
+  column 1 done (1s)
+L=1 r=sym: det M (dL dR)^L = -(r - 1)**2*(r + 1)**2*(alpha + beta + delta + gamma)/r
+  constant factor r - 1 ^ 2
+  constant factor r + 1 ^ 2
+  rate factor: total degree 1, 4 terms, coefficient signs {1}, mult 1
+  (1s)
+
+real	0m2.759s
+user	0m0.030s
+sys	0m0.000s
+  column 1 done (2s)
+  column 2 done (7s)
+L=2 r=sym: det M (dL dR)^L = (r - 1)**4*(r + 1)**4*(r**2 + 1)*(alpha**2*beta + alpha**2*delta + alpha**2 + alpha*beta**2 + 2*alpha*beta*delta + 2*alpha*beta*gamma + alpha*beta*r**2 + alpha*beta + alpha*delta**2 + 2*alpha*delta*gamma + alpha*delta*r**2 + alpha*delta + alpha*gamma*r**2 + alpha*gamma + beta**2*gamma + beta**2 + 2*beta*delta*gamma + beta*delta*r**2 + beta*delta + beta*gamma**2 + beta*gamma*r**2 + beta*gamma + delta**2*gamma + delta**2*r**2 + delta*gamma**2 + delta*gamma*r**2 + delta*gamma + gamma**2*r**2)/(4*r**4)
+  constant factor r - 1 ^ 4
+  constant factor r + 1 ^ 4
+  constant factor r**2 + 1 ^ 1
+  rate factor: total degree 4, 28 terms, coefficient signs {1}, mult 1
+  (7s)
+
+real	0m8.620s
+user	0m0.000s
+sys	0m0.015s
+  column 1 done (4s)
+  column 2 done (10s)
+  column 3 done (22s)
+L=3 r=sym: det M (dL dR)^L = -(r - 1)**6*(r + 1)**6*(r**2 + 1)*(r**2 - r + 1)*(r**2 + r + 1)*(2*alpha**3*beta**2 + alpha**3*beta*delta*r**2 + 3*alpha**3*beta*delta + alpha**3*beta*r**2 + 2*alpha**3*beta + alpha**3*delta**2*r**2 + alpha**3*delta**2 + alpha**3*delta*r**2 + 2*alpha**3*delta + alpha**3 + 2*alpha**2*beta**3 + alpha**2*beta**2*delta*r**2 + 5*alpha**2*beta**2*delta + alpha**2*beta**2*gamma*r**2 + 5*alpha**2*beta**2*gamma + 4*alpha**2*beta**2*r**2 + 2*alpha**2*beta**2 + 2*alpha**2*beta*delta**2*r**2 + 4*alpha**2*beta*delta**2 + 5*alpha**2*beta*delta*gamma*r**2 + 7*alpha**2*beta*delta*gamma + 2*alpha**2*beta*delta*r**4 + 6*alpha**2*beta*delta*r**2 + 4*alpha**2*beta*delta + alpha**2*beta*gamma*r**4 + 5*alpha**2*beta*gamma*r**2 + 3*alpha**2*beta*gamma + alpha**2*beta*r**4 + alpha**2*beta*r**2 + alpha**2*beta + alpha**2*delta**3*r**2 + alpha**2*delta**3 + 4*alpha**2*delta**2*gamma*r**2 + 2*alpha**2*delta**2*gamma + 2*alpha**2*delta**2*r**4 + 2*alpha**2*delta**2*r**2 + 2*alpha**2*delta**2 + alpha**2*delta*gamma*r**4 + 5*alpha**2*delta*gamma*r**2 + 3*alpha**2*delta*gamma + alpha**2*delta*r**4 + alpha**2*delta*r**2 + alpha**2*delta + alpha**2*gamma*r**4 + alpha**2*gamma*r**2 + alpha**2*gamma + alpha*beta**3*gamma*r**2 + 3*alpha*beta**3*gamma + alpha*beta**3*r**2 + 2*alpha*beta**3 + 5*alpha*beta**2*delta*gamma*r**2 + 7*alpha*beta**2*delta*gamma + alpha*beta**2*delta*r**4 + 5*alpha*beta**2*delta*r**2 + 3*alpha*beta**2*delta + 2*alpha*beta**2*gamma**2*r**2 + 4*alpha*beta**2*gamma**2 + 2*alpha*beta**2*gamma*r**4 + 6*alpha*beta**2*gamma*r**2 + 4*alpha*beta**2*gamma + alpha*beta**2*r**4 + alpha*beta**2*r**2 + alpha*beta**2 + 7*alpha*beta*delta**2*gamma*r**2 + 5*alpha*beta*delta**2*gamma + 3*alpha*beta*delta**2*r**4 + 5*alpha*beta*delta**2*r**2 + alpha*beta*delta**2 + 7*alpha*beta*delta*gamma**2*r**2 + 5*alpha*beta*delta*gamma**2 + 6*alpha*beta*delta*gamma*r**4 + 12*alpha*beta*delta*gamma*r**2 + 6*alpha*beta*delta*gamma + alpha*beta*delta*r**6 + 2*alpha*beta*delta*r**4 + 2*alpha*beta*delta*r**2 + alpha*beta*delta + 3*alpha*beta*gamma**2*r**4 + 5*alpha*beta*gamma**2*r**2 + alpha*beta*gamma**2 + alpha*beta*gamma*r**6 + 2*alpha*beta*gamma*r**4 + 2*alpha*beta*gamma*r**2 + alpha*beta*gamma + 3*alpha*delta**3*gamma*r**2 + alpha*delta**3*gamma + 2*alpha*delta**3*r**4 + alpha*delta**3*r**2 + 5*alpha*delta**2*gamma**2*r**2 + alpha*delta**2*gamma**2 + 4*alpha*delta**2*gamma*r**4 + 6*alpha*delta**2*gamma*r**2 + 2*alpha*delta**2*gamma + alpha*delta**2*r**6 + alpha*delta**2*r**4 + alpha*delta**2*r**2 + 3*alpha*delta*gamma**2*r**4 + 5*alpha*delta*gamma**2*r**2 + alpha*delta*gamma**2 + alpha*delta*gamma*r**6 + 2*alpha*delta*gamma*r**4 + 2*alpha*delta*gamma*r**2 + alpha*delta*gamma + alpha*gamma**2*r**6 + alpha*gamma**2*r**4 + alpha*gamma**2*r**2 + beta**3*gamma**2*r**2 + beta**3*gamma**2 + beta**3*gamma*r**2 + 2*beta**3*gamma + beta**3 + 4*beta**2*delta*gamma**2*r**2 + 2*beta**2*delta*gamma**2 + beta**2*delta*gamma*r**4 + 5*beta**2*delta*gamma*r**2 + 3*beta**2*delta*gamma + beta**2*delta*r**4 +
+  constant factor r - 1 ^ 6
+  constant factor r + 1 ^ 6
+  constant factor r**2 - r + 1 ^ 1
+  constant factor r**2 + 1 ^ 1
+  constant factor r**2 + r + 1 ^ 1
+  rate factor: total degree 9, 165 terms, coefficient signs {1}, mult 1
+  (30s)
+
+real	0m32.085s
+user	0m0.015s
+sys	0m0.015s
+  column 1 done (0s)
+  column 2 done (1s)
+  column 3 done (1s)
+L=3 r=1/2: det M (dL dR)^L = -76545*(128*alpha**3*beta**2 + 208*alpha**3*beta*delta + 144*alpha**3*beta + 80*alpha**3*delta**2 + 144*alpha**3*delta + 64*alpha**3 + 128*alpha**2*beta**3 + 336*alpha**2*beta**2*delta + 336*alpha**2*beta**2*gamma + 192*alpha**2*beta**2 + 288*alpha**2*beta*delta**2 + 528*alpha**2*beta*delta*gamma + 360*alpha**2*beta*delta + 276*alpha**2*beta*gamma + 84*alpha**2*beta + 80*alpha**2*delta**3 + 192*alpha**2*delta**2*gamma + 168*alpha**2*delta**2 + 276*alpha**2*delta*gamma + 84*alpha**2*delta + 84*alpha**2*gamma + 208*alpha*beta**3*gamma + 144*alpha*beta**3 + 528*alpha*beta**2*delta*gamma + 276*alpha*beta**2*delta + 288*alpha*beta**2*gamma**2 + 360*alpha*beta**2*gamma + 84*alpha*beta**2 + 432*alpha*beta*delta**2*gamma + 156*alpha*beta*delta**2 + 432*alpha*beta*delta*gamma**2 + 600*alpha*beta*delta*gamma + 105*alpha*beta*delta + 156*alpha*beta*gamma**2 + 105*alpha*beta*gamma + 112*alpha*delta**3*gamma + 24*alpha*delta**3 + 144*alpha*delta**2*gamma**2 + 240*alpha*delta**2*gamma + 21*alpha*delta**2 + 156*alpha*delta*gamma**2 + 105*alpha*delta*gamma + 21*alpha*gamma**2 + 80*beta**3*gamma**2 + 144*beta**3*gamma + 64*beta**3 + 192*beta**2*delta*gamma**2 + 276*beta**2*delta*gamma + 84*beta**2*delta + 80*beta**2*gamma**3 + 168*beta**2*gamma**2 + 84*beta**2*gamma + 144*beta*delta**2*gamma**2 + 156*beta*delta**2*gamma + 21*beta*delta**2 + 112*beta*delta*gamma**3 + 240*beta*delta*gamma**2 + 105*beta*delta*gamma + 24*beta*gamma**3 + 21*beta*gamma**2 + 32*delta**3*gamma**2 + 24*delta**3*gamma + delta**3 + 32*delta**2*gamma**3 + 72*delta**2*gamma**2 + 21*delta**2*gamma + 24*delta*gamma**3 + 21*delta*gamma**2 + gamma**3)/524288
+  rate factor: total degree 5, 69 terms, coefficient signs {1}, mult 1
+  (2s)
+
+real	0m2.762s
+user	0m0.015s
+sys	0m0.000s
+  column 1 done (0s)
+  column 2 done (1s)
+  column 3 done (1s)
+  column 4 done (2s)
+L=4 r=1/2: det M (dL dR)^L = 58556925*(21504*alpha**4*beta**3 + 44544*alpha**4*beta**2*delta + 25856*alpha**4*beta**2 + 29760*alpha**4*beta*delta**2 + 43072*alpha**4*beta*delta + 14592*alpha**4*beta + 6720*alpha**4*delta**3 + 17216*alpha**4*delta**2 + 14592*alpha**4*delta + 4096*alpha**4 + 21504*alpha**3*beta**4 + 66048*alpha**3*beta**3*delta + 66048*alpha**3*beta**3*gamma + 35584*alpha**3*beta**3 + 74304*alpha**3*beta**2*delta**2 + 130368*alpha**3*beta**2*delta*gamma + 87168*alpha**3*beta**2*delta + 61376*alpha**3*beta**2*gamma + 20352*alpha**3*beta**2 + 36480*alpha**3*beta*delta**3 + 81600*alpha**3*beta*delta**2*gamma + 70896*alpha**3*beta*delta**2 + 99280*alpha**3*beta*delta*gamma + 38304*alpha**3*beta*delta + 26064*alpha**3*beta*gamma + 5440*alpha**3*beta + 6720*alpha**3*delta**4 + 17280*alpha**3*delta**3*gamma + 19312*alpha**3*delta**3 + 37904*alpha**3*delta**2*gamma + 17952*alpha**3*delta**2 + 26064*alpha**3*delta*gamma + 5440*alpha**3*delta + 5440*alpha**3*gamma + 44544*alpha**2*beta**4*gamma + 25856*alpha**2*beta**4 + 130368*alpha**2*beta**3*delta*gamma + 61376*alpha**2*beta**3*delta + 74304*alpha**2*beta**3*gamma**2 + 87168*alpha**2*beta**3*gamma + 20352*alpha**2*beta**3 + 137664*alpha**2*beta**2*delta**2*gamma + 51168*alpha**2*beta**2*delta**2 + 137664*alpha**2*beta**2*delta*gamma**2 + 185904*alpha**2*beta**2*delta*gamma + 39312*alpha**2*beta**2*delta + 51168*alpha**2*beta**2*gamma**2 + 39312*alpha**2*beta**2*gamma + 5712*alpha**2*beta**2 + 62400*alpha**2*beta*delta**3*gamma + 17744*alpha**2*beta*delta**3 + 78336*alpha**2*beta*delta**2*gamma**2 + 129312*alpha**2*beta*delta**2*gamma + 22428*alpha**2*beta*delta**2 + 78576*alpha**2*beta*delta*gamma**2 + 66024*alpha**2*beta*delta*gamma + 7140*alpha**2*beta*delta + 13860*alpha**2*beta*gamma**2 + 7140*alpha**2*beta*gamma + 10560*alpha**2*delta**4*gamma + 2096*alpha**2*delta**4 + 14976*alpha**2*delta**3*gamma**2 + 30576*alpha**2*delta**3*gamma + 3468*alpha**2*delta**3 + 27408*alpha**2*delta**2*gamma**2 + 26712*alpha**2*delta**2*gamma + 1428*alpha**2*delta**2 + 13860*alpha**2*delta*gamma**2 + 7140*alpha**2*delta*gamma + 1428*alpha**2*gamma**2 + 29760*alpha*beta**4*gamma**2 + 43072*alpha*beta**4*gamma + 14592*alpha*beta**4 + 81600*alpha*beta**3*delta*gamma**2 + 99280*alpha*beta**3*delta*gamma + 26064*alpha*beta**3*delta + 36480*alpha*beta**3*gamma**3 + 70896*alpha*beta**3*gamma**2 + 38304*alpha*beta**3*gamma + 5440*alpha*beta**3 + 78336*alpha*beta**2*delta**2*gamma**2 + 78576*alpha*beta**2*delta**2*gamma + 13860*alpha*beta**2*delta**2 + 62400*alpha*beta**2*delta*gamma**3 + 129312*alpha*beta**2*delta*gamma**2 + 66024*alpha*beta**2*delta*gamma + 7140*alpha*beta**2*delta + 17744*alpha*beta**2*gamma**3 + 22428*alpha*beta**2*gamma**2 + 7140*alpha*beta**2*gamma + 30912*alpha*beta*delta**3*gamma**2 + 25120*alpha*beta*delta**3*gamma + 2496*alpha*beta*delta**3 + 30912*alpha*beta*delta**2*gamma**3 + 71424*alpha*beta*delta**2*gamma**2 + 32256*alpha*beta*delta**2*gamma + 1785*alpha*beta*delta**2 + 25120*alpha*beta*delta*gamma**3 + 3225
+  rate factor: total degree 7, 165 terms, coefficient signs {1}, mult 1
+  (4s)
+
+real	0m5.311s
+user	0m0.015s
+sys	0m0.000s
+  column 1 done (6s)
+  column 2 done (13s)
+  column 3 done (25s)
+  column 4 done (42s)
+L=4 r=sym: det M (dL dR)^L = (r - 1)**8*(r + 1)**8*(r**2 + 1)**2*(r**4 + 1)*(r**2 - r + 1)*(r**2 + r + 1)*(alpha**4*beta**3*r**2 + 5*alpha**4*beta**3 + 2*alpha**4*beta**2*delta*r**4 + 7*alpha**4*beta**2*delta*r**2 + 9*alpha**4*beta**2*delta + alpha**4*beta**2*r**4 + 5*alpha**4*beta**2*r**2 + 5*alpha**4*beta**2 + alpha**4*beta*delta**2*r**6 + 4*alpha**4*beta*delta**2*r**4 + 8*alpha**4*beta*delta**2*r**2 + 5*alpha**4*beta*delta**2 + alpha**4*beta*delta*r**6 + 4*alpha**4*beta*delta*r**4 + 9*alpha**4*beta*delta*r**2 + 8*alpha**4*beta*delta + alpha**4*beta*r**4 + 2*alpha**4*beta*r**2 + 3*alpha**4*beta + alpha**4*delta**3*r**6 + 2*alpha**4*delta**3*r**4 + 2*alpha**4*delta**3*r**2 + alpha**4*delta**3 + alpha**4*delta**2*r**6 + 3*alpha**4*delta**2*r**4 + 4*alpha**4*delta**2*r**2 + 3*alpha**4*delta**2 + alpha**4*delta*r**4 + 2*alpha**4*delta*r**2 + 3*alpha**4*delta + alpha**4 + alpha**3*beta**4*r**2 + 5*alpha**3*beta**4 + 2*alpha**3*beta**3*delta*r**4 + 8*alpha**3*beta**3*delta*r**2 + 14*alpha**3*beta**3*delta + 2*alpha**3*beta**3*gamma*r**4 + 8*alpha**3*beta**3*gamma*r**2 + 14*alpha**3*beta**3*gamma + 3*alpha**3*beta**3*r**4 + 14*alpha**3*beta**3*r**2 + 5*alpha**3*beta**3 + alpha**3*beta**2*delta**2*r**6 + 6*alpha**3*beta**2*delta**2*r**4 + 15*alpha**3*beta**2*delta**2*r**2 + 14*alpha**3*beta**2*delta**2 + alpha**3*beta**2*delta*gamma*r**6 + 17*alpha**3*beta**2*delta*gamma*r**4 + 31*alpha**3*beta**2*delta*gamma*r**2 + 23*alpha**3*beta**2*delta*gamma + 6*alpha**3*beta**2*delta*r**6 + 19*alpha**3*beta**2*delta*r**4 + 28*alpha**3*beta**2*delta*r**2 + 13*alpha**3*beta**2*delta + 3*alpha**3*beta**2*gamma*r**6 + 11*alpha**3*beta**2*gamma*r**4 + 21*alpha**3*beta**2*gamma*r**2 + 9*alpha**3*beta**2*gamma + 2*alpha**3*beta**2*r**6 + 7*alpha**3*beta**2*r**4 + 6*alpha**3*beta**2*r**2 + 3*alpha**3*beta**2 + 2*alpha**3*beta*delta**3*r**6 + 6*alpha**3*beta*delta**3*r**4 + 10*alpha**3*beta*delta**3*r**2 + 6*alpha**3*beta*delta**3 + 7*alpha**3*beta*delta**2*gamma*r**6 + 25*alpha**3*beta*delta**2*gamma*r**4 + 29*alpha**3*beta*delta**2*gamma*r**2 + 11*alpha**3*beta*delta**2*gamma + 3*alpha**3*beta*delta**2*r**8 + 11*alpha**3*beta*delta**2*r**6 + 22*alpha**3*beta*delta**2*r**4 + 19*alpha**3*beta*delta**2*r**2 + 11*alpha**3*beta*delta**2 + alpha**3*beta*delta*gamma*r**8 + 11*alpha**3*beta*delta*gamma*r**6 + 29*alpha**3*beta*delta*gamma*r**4 + 33*alpha**3*beta*delta*gamma*r**2 + 14*alpha**3*beta*delta*gamma + 2*alpha**3*beta*delta*r**8 + 6*alpha**3*beta*delta*r**6 + 12*alpha**3*beta*delta*r**4 + 10*alpha**3*beta*delta*r**2 + 6*alpha**3*beta*delta + alpha**3*beta*gamma*r**8 + 3*alpha**3*beta*gamma*r**6 + 9*alpha**3*beta*gamma*r**4 + 7*alpha**3*beta*gamma*r**2 + 4*alpha**3*beta*gamma + alpha**3*beta*r**6 + alpha**3*beta*r**4 + alpha**3*beta*r**2 + alpha**3*beta + alpha**3*delta**4*r**6 + 2*alpha**3*delta**4*r**4 + 2*alpha**3*delta**4*r**2 + alpha**3*delta**4 + 6*alpha**3*delta**3*gamma*r**6 + 10*alpha**3*delta**3*gamma*r**4 + 6*alpha**3*delta**3*gamma*r**2 + 2*alpha**3*delta**3*gamma + 3*alpha**3*delta**3*
+  constant factor r - 1 ^ 8
+  constant factor r + 1 ^ 8
+  constant factor r**2 - r + 1 ^ 1
+  constant factor r**2 + r + 1 ^ 1
+  constant factor r**2 + 1 ^ 2
+  constant factor r**4 + 1 ^ 1
+  rate factor: total degree 16, 719 terms, coefficient signs {1}, mult 1
+  (139s)
+
+real	2m20.535s
+user	0m0.015s
+sys	0m0.015s

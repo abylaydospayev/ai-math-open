@@ -1,0 +1,10 @@
+a=(0,) d=(1,) generator=['0', '1', '-2/3', '11/27', '-17/81', '443/4860', '-743/21870'] contour=['0', '1', '-2/3', '11/27', '-17/81', '443/4860', '-743/21870'] match=True
+a=(0,) d=(2,) generator=['0', '0', '0', '0', '1/12', '-1/9', '7/81'] contour=['0', '0', '0', '0', '1/12', '-1/9', '7/81'] match=True
+a=(1, 0) d=(1, 0) generator=['0', '0', '1/2', '-4/9', '19/72', '-10/81', '281/5832'] contour=['0', '0', '1/2', '-4/9', '19/72', '-10/81', '281/5832'] match=True
+a=(1, 0) d=(1, 1) generator=['0', '0', '0', '0', '1/12', '-1/9', '115/1296'] contour=['0', '0', '0', '0', '1/12', '-1/9', '115/1296'] match=True
+a=(2, 0) d=(1, 1) generator=['0', '0', '0', '0', '0', '1/24', '-37/540'] contour=['0', '0', '0', '0', '0', '1/24', '-37/540'] match=True
+ALL MATCH: True
+CORRUPTION cross_reversed on a=(1, 0) d=(1, 1): contour=['0', '0', '0', '0', '-1/12', '1/6', '-1087/6480']  match=False (expected False)
+CORRUPTION measure_tau1 on a=(0,) d=(2,): contour=['0', '0', '0', '0', '1/12', '-1/12', '29/540']  match=False (expected False)
+CORRUPTION energy_no_tau on a=(0,) d=(1,): contour=['0', '1', '-2/3', '20/27', '-41/81', '739/2430', '-3353/21870']  match=False (expected False)
+CORRUPTION ordinary binomial C(N_0,2): match=True (expected False)

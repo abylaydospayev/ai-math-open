@@ -1,0 +1,5 @@
+L=4 k=1  dual ASEP(tau,1): mismatches=0   corrupted dual ASEP(1,tau): mismatches=36
+L=5 k=1  dual ASEP(tau,1): mismatches=0   corrupted dual ASEP(1,tau): mismatches=92
+L=5 k=2  dual ASEP(tau,1): mismatches=0   corrupted dual ASEP(1,tau): mismatches=126
+L=5 k=3  dual ASEP(tau,1): mismatches=0   corrupted dual ASEP(1,tau): mismatches=63
+L=6 k=2  dual ASEP(tau,1): mismatches=0   corrupted dual ASEP(1,tau): mismatches=402

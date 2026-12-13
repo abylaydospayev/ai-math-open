@@ -1,0 +1,7 @@
+corrupt f (tau^2 ab): n=3 r=1 sum=2*tau + 1  equals [n r]_tau? False (expected False)
+corrupt f (tau^2 ab): n=4 r=2 sum=-(2*tau + 1)*(tau**2 - 2*tau - 1)  equals [n r]_tau? False (expected False)
+corrupt f ((1+tau^2) a): n=3 r=1 sum=tau**4 + 2*tau**2 - tau + 1  equals [n r]_tau? False (expected False)
+corrupt f ((1+tau^2) a): n=4 r=2 sum=(tau**4 + 2*tau**2 - 2*tau + 1)*(tau**4 + 2*tau**2 - tau + 1)  equals [n r]_tau? False (expected False)
+corrupt f (2a): n=3 r=1 sum=4 - tau  equals [n r]_tau? False (expected False)
+corrupt f (2a): n=4 r=2 sum=2*(tau - 4)*(tau - 2)  equals [n r]_tau? False (expected False)
+swapped f, n=4 r=2: (tau**2 + 1)*(tau**2 + tau + 1) True

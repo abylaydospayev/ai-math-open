@@ -1,0 +1,27 @@
+A7 n=1 r=0  sum=1  [n r]=1  True
+A7 n=1 r=1  sum=1  [n r]=1  True
+A7 n=2 r=0  sum=1  [n r]=1  True
+A7 n=2 r=1  sum=tau + 1  [n r]=tau + 1  True
+A7 n=2 r=2  sum=1  [n r]=1  True
+A7 n=3 r=0  sum=1  [n r]=1  True
+A7 n=3 r=1  sum=tau**2 + tau + 1  [n r]=tau**2 + tau + 1  True
+A7 n=3 r=2  sum=tau**2 + tau + 1  [n r]=tau**2 + tau + 1  True
+A7 n=3 r=3  sum=1  [n r]=1  True
+A7 n=4 r=0  sum=1  [n r]=1  True
+A7 n=4 r=1  sum=(tau + 1)*(tau**2 + 1)  [n r]=tau**3 + tau**2 + tau + 1  True
+A7 n=4 r=2  sum=(tau**2 + 1)*(tau**2 + tau + 1)  [n r]=tau**4 + tau**3 + 2*tau**2 + tau + 1  True
+A7 n=4 r=3  sum=(tau + 1)*(tau**2 + 1)  [n r]=tau**3 + tau**2 + tau + 1  True
+A7 n=4 r=4  sum=1  [n r]=1  True
+A7 all: True
+A7 corrupted (f(c,d) instead of f(d,c)), n=3 r=1: tau**2 + tau + 1  equals [3 1]? True
+A6 k=2: True
+A6 k=3: True
+A9 pair : True
+A9 eps  : True
+A9 meas : True
+A7 factor in X: True
+A4_N (N=2,3; several band layouts, all k): True 39 cases
+A4_N corrupted (tau^(i+1) in phi), Ms=(2,4), k=2: False
+C1 single: True
+C1 product k=3: True
+C1 corrupted (g(cx)/g(2x) without the 2): False
